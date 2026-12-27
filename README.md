@@ -1,2 +1,1 @@
-# Render-Access
-Render Access
+ALLOWED_ORIGIN, OTP_HMAC_SECRET, SMSPortal or Twilio keys, Microsoft Graph keys, and Meta Graph keys
